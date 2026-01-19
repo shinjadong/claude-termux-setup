@@ -1,0 +1,6 @@
+id=termux_obsidian_mount
+name=Termux Home Mount for Obsidian
+version=1.0
+versionCode=1
+author=Claude
+description=Bind mount Termux home to shared storage for Obsidian access
